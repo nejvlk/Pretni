@@ -1,0 +1,2 @@
+# Pretni
+hra o pretinani
