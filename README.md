@@ -5,7 +5,7 @@ hra o pretinani
 © 2026 NejVlk / vlcacci. Všechna práva vyhrazena.
 
 ## 1. Hra a zdrojový kód
-Samotná hra **[Název hry]**, její zdrojový kód, grafika, zvuky a původní obsah jsou chráněny autorským právem autora **NejVlk** (pod značkou **vlcacci**).
+Samotná hra **[Přetni]**, její zdrojový kód, grafika, zvuky a původní obsah jsou chráněny autorským právem autora **NejVlk** (pod značkou **vlcacci**).
 * **Není dovoleno** hru ani její kód kopírovat, upravovat, vydávat pod jiným jménem nebo je prodávat jako vlastní dílo.
 * Kód na GitHubu je zveřejněn pro nahlédnutí a učení.
 
